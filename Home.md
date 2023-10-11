@@ -8,7 +8,7 @@ The product backlog can be found [here](https://github.com/orgs/CMPUT301F23T09/p
 * Part 3 user stories are labelled `first-half`.
 * Part 4 user stories are labelled `second-half`.
 
-User stories are also given a tag `low-risk`, `medium-risk`, or `high-risk` based on estimated risk level. Additionally, they are assigned story points in a comment replying to the issue. See [this issue](https://github.com/CMPUT301F23T09/Bread-Heads/issues/11) for an example.
+User stories are numbered with a prefix in square brackets that corresponds with the numbering given in the Project Description, like [01.02.01] for User Story 01.02.01. They are also given a label `low-risk`, `medium-risk`, or `high-risk` based on estimated risk level. Additionally, they are assigned story points in a comment replying to the issue. See [this issue](https://github.com/CMPUT301F23T09/Bread-Heads/issues/11) for an example.
 
 When you begin working on an issue, move it to "In Progress" in the backlog. When you are finished working on it and have submitted a pull request, move it to "Done".
 
