@@ -1,5 +1,4 @@
 # Item List (Main Menu) 
-
 ![main menu item list](https://github.com/CMPUT301F23T09/Bread-Heads/assets/70915141/60e29ade-b162-47bd-9e56-c810eacd8574)
 
 - **Main Menu Item List**: Displays all items stored in the database. The main port of access for the different items. From this screen, users can add see a brief summary of existing items (showing description, make, model, date, value), add and delete items, search, sort, or filter the list, or change their current username. Rows can also be tapped to show more detail.
@@ -12,10 +11,25 @@
   - (g) Individual row in the list; each row represents one item, and tapping a row expands it (see "Expanded Item View")
   - (h) Bottom bar; if tapped, sort functionality appears (see "Sorting View")
   - (i) Total value of all rows currently displayed
-- **Expanded Item View**: Expands the item, showing all its details. Notably, expanding a list shows its tags and its photos. Users can edit the item or condense the list.
+- **Expanded Item View**: Expands the item, showing all its details. Notably, expanding a list shows its tags and its photos. Users can edit the item or condense the list. Tag list is horizontally scrollable if it gets too long, while the displayed image (if it exists) has dedicated navigation buttons.
   - (j) Edit entry button; Condense item view button
   - (k) Previous photo (if multiple exist); only appears if item has ≥2 photos
   - (l) Next photo (if multiple exist); only appears if item has ≥2 photos
 - **Sorting View**: Shows main menu with sort functionality enabled.
   - (m) Sort order (ascending or descending; descending by default)
   - (n) Sort parameter (Date by default); tapping this opens a dropdown box that lists the different possible sort parameters, as pictured
+
+# Item and User Selection
+![item selection and user](https://github.com/CMPUT301F23T09/Bread-Heads/assets/70915141/86bdb7b0-0c07-4cee-b728-eb6b5655fd3e)
+
+- **Item Selection**: Checkboxes appear next to items to allow for applying actions to multiple entries (either bulk deletion or bulk tagging).
+  - (a) Checkboxes replace edit buttons to indicate whether an item is selected or not
+  - (b) Confirm button
+  - (c) Cancel button
+  - (d) User prompt; instructs user on what happens to selected items (adds tags to items or deletes them)
+- **Bulk Tag Adding**: After choosing items with the Item Selection UI, allows users to specify which tags they are adding. 
+  - (e) Checked tags will be added to all previously selected elements
+- **Change User Screen**: Screen for changing a user's name. If the user enters a novel name, an entry in the database is created for them; otherwise, they are associated with the existing entry of that name.
+  - (f) Username entry box
+  - (g) Confirm button
+  - (h) Cancel button
