@@ -1,3 +1,5 @@
+See [storyboard](https://github.com/CMPUT301F23T09/Bread-Heads/wiki/Storyboard) to view these screens in context with labels of what user stories they addressed.
+
 # Item List (Main Menu) 
 ![main menu item list](https://github.com/CMPUT301F23T09/Bread-Heads/assets/70915141/60e29ade-b162-47bd-9e56-c810eacd8574)
 
