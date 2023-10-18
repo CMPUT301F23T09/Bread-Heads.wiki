@@ -1,16 +1,10 @@
 Place CRC cards here.
 --------------------------------------------------------------------------------------
-|Class: Items                                                                        |
-|------------------------------------------------------------------------------------|
-|Responsibilities:                                                                   |
-|- Add an item to the list with a date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, and comment.           |
-|- View item details.                                                                |
-|- Edit item details.                                                                |
-|- Delete an item.                                                                   |
-|------------------------------------------------------------------------------------|
-|Collaborators:                                                                      |
-|- List of Items                                                                     |
-|- Tags                                                                              |
-|- Photographs                                                                       |
-|- Scanning                                                                          |
+|Class: Items                                                                        ||
+|-|-|
+|Responsibilities:                                                                   |Collaborators|
+|- Add an item to the list with a date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, and comment.           | - ItemList |
+|- View item details.                                                                | - Tag |
+|- Edit item details.                                                                | - Photograph |
+|- Delete an item.                                                                   | - Scanning | 
 --------------------------------------------------------------------------------------
