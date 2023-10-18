@@ -1,4 +1,4 @@
-Click these links to view the storyboard in a dedicated page (easy zooming):
+Click these links to open the storyboard in a dedicated page (easy zooming):
 
 - [2858 x 4043](https://github.com/CMPUT301F23T09/Bread-Heads/assets/70915141/ca45a058-462c-434f-893e-afc14fa2feb7)
 - [5716 x 8086](https://github.com/CMPUT301F23T09/Bread-Heads/assets/70915141/fe5cbfa3-9864-4eaa-8339-88c367edb5f1)
