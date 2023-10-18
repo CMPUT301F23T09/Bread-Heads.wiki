@@ -13,8 +13,8 @@
   - (i) Total value of all rows currently displayed
 - **Expanded Item View**: Expands the item, showing all its details. Notably, expanding a list shows its tags and its photos. Users can edit the item or condense the list. Tag list is horizontally scrollable if it gets too long, while the displayed image (if it exists) has dedicated navigation buttons.
   - (j) Edit entry button; Condense item view button
-  - (k) Previous photo (if multiple exist); only appears if item has ≥2 photos
-  - (l) Next photo (if multiple exist); only appears if item has ≥2 photos
+  - (k) Previous photo (if multiple exist)
+  - (l) Next photo
 - **Sorting View**: Shows main menu with sort functionality enabled.
   - (m) Sort order (ascending or descending; descending by default)
   - (n) Sort parameter (Date by default); tapping this opens a dropdown box that lists the different possible sort parameters, as pictured
@@ -33,3 +33,15 @@
   - (f) Username entry box
   - (g) Confirm button
   - (h) Cancel button
+
+# Add or Create Item
+![add or create item popup](https://github.com/CMPUT301F23T09/Bread-Heads/assets/70915141/727675d4-0add-4c39-83d1-b8e4c7b236f4)
+
+- **Add or Create Item Popup**: Allows for specifying the values of a new item, or changing the values of an existing item. Contains fields for the different parameters of the item. Vertically scrollable.
+  - (a) Add or remove tags
+  - (b) Camera button; when pressed, opens dropdown allowing for selection of whether to take a new photo, use an existing photo, or scan a barcode and fill in item details from that
+  - (c) Cancel button
+  - (d) Confirm button
+  - (e) Previous photo
+  - (f) Next photo
+  - (g) Delete image popup button; appears on long-pressing image, disappears when changing image or view
