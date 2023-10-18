@@ -37,7 +37,7 @@
 # Add or Create Item
 ![add or create item popup](https://github.com/CMPUT301F23T09/Bread-Heads/assets/70915141/727675d4-0add-4c39-83d1-b8e4c7b236f4)
 
-- **Add or Create Item Popup**: Allows for specifying the values of a new item, or changing the values of an existing item. Contains fields for the different parameters of the item. Vertically scrollable.
+- **Add or Create Item Popup**: Allows for specifying the values of a new item, or changing the values of an existing item. Contains fields for the different parameters of the item. Vertically scrollable, showing image info near the bottom.
   - (a) Add or remove tags
   - (b) Camera button; when pressed, opens dropdown allowing for selection of whether to take a new photo, use an existing photo, or scan a barcode and fill in item details from that
   - (c) Cancel button
@@ -45,3 +45,16 @@
   - (e) Previous photo
   - (f) Next photo
   - (g) Delete image popup button; appears on long-pressing image, disappears when changing image or view
+
+# Photos and Barcodes
+![photos](https://github.com/CMPUT301F23T09/Bread-Heads/assets/70915141/710c4f68-8911-4c82-ab83-f06b0e842217)
+
+- **Barcode Scanner**: Screen for scanning barcodes, allowing users to populate item info based on barcode information.
+  - (a) Camera view, with the detected barcode highlighted
+  - (b) Scan button
+- **Take Photo**: Screen for taking a new photo to attach to an image.
+  - (c) Camera view
+  - (d) Capture photo button
+- **Select Photos From Gallery**: Screen for attaching an existing image from the phone's photo gallery or internal storage.
+  - (e) Previews of images from gallery
+  - (f) Check indicates selected images; multiple can be attached at once
