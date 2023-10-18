@@ -58,3 +58,16 @@
 - **Select Photos From Gallery**: Screen for attaching an existing image from the phone's photo gallery or internal storage.
   - (e) Previews of images from gallery
   - (f) Check indicates selected images; multiple can be attached at once
+
+# Keyword Search and Tags
+![tags and search](https://github.com/CMPUT301F23T09/Bread-Heads/assets/70915141/52e20f7d-dc5b-4312-ae73-1d45606cc374)
+
+- **Search/Filter by Keyword**: Popup for searching or filtering the list by a specific keyword.
+  - (a) Keyword entry field
+  - (b) Cancel button
+  - (c) Confirm button
+- **Add Tags to Item**: Popup for adding existing tags to an item. Multiple tags can be added at once by checking them. Tapping outside the pop-up hides it, applying the selected tags to the item.
+- **Create New Tag**: Popup for creating a new tag that can be applied to items.
+  - (d) Tag name entry field
+  - (e) Confirm button
+  - (f) Cancel button
