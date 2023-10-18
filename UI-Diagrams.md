@@ -18,4 +18,4 @@
   - (l) Next photo (if multiple exist); only appears if item has ≥2 photos
 - **Sorting View**: Shows main menu with sort functionality enabled.
   - (m) Sort order (ascending or descending; descending by default)
-  - (n) Sort parameter (Date by default)
+  - (n) Sort parameter (Date by default); tapping this opens a dropdown box that lists the different possible sort parameters, as pictured
