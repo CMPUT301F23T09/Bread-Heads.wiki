@@ -4,3 +4,5 @@ Click these links to view the storyboard in a new tab (easy zooming):
 - [5716 x 8086](https://github.com/CMPUT301F23T09/Bread-Heads/assets/70915141/27c6c904-0e2b-477c-a70c-a6d290a5dfaa)
 
 ![App Main Menu](https://github.com/CMPUT301F23T09/Bread-Heads/assets/70915141/27c6c904-0e2b-477c-a70c-a6d290a5dfaa)
+
+Many icons in our UI mockups are courtesy of the open-source [Iconsax Icon Set](https://iconduck.com/sets/iconsax-icon-set).
