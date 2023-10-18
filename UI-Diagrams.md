@@ -5,7 +5,7 @@
   - (a) Change user button
   - (b) Displays current username
   - (c) Delete item button
-  - (d) Filter list button
+  - (d) Filter list button; when filter is active, converts into a disable filter button
   - (e) Search list for keyword button
   - (f) Add item button
   - (g) Individual row in the list; each row represents one item, and tapping a row expands it (see "Expanded Item View")
