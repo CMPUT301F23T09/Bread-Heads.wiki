@@ -21,3 +21,4 @@ When you begin working on an issue, move it to "In Progress" in the backlog. Whe
 # Other Info
 
 * [Group Members](https://github.com/CMPUT301F23T09/Bread-Heads/blob/main/doc/team.txt)
+* [Sprint Records](https://github.com/CMPUT301F23T09/Bread-Heads/wiki/Sprint-Records)
