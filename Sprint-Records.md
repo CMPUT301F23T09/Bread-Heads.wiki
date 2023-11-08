@@ -31,7 +31,7 @@ Each Tuesday lab, we hold an in-person sprint meeting to discuss what we've acco
 
 * Held a short summary of every group member's work over the past few days, and discussed with each of them how they might achieve their final few issues over the weekend.
 * Discussed the UI as it currently exists and how it can be improved.
-* Further discussed the UML diagram. David had nicely set up a framework on Figma that we could build off of.
+* Further discussed the UML diagram. David had nicely set up a framework on Figma that we could build off of. We are all taking some amount of collective responsibility by actively updating the UML diagram as we work on the code, but David is the "guy in charge" for now.
 * Discussed documentation on the repository and its wiki.
 * Further discussion of the topbar/back button functionality, of the internal representation and manipulation of dates (in short, store them as Strings to align with Firestore but convert to LocalDate when necessary), and of minor bugs encountered with running the code.
 
