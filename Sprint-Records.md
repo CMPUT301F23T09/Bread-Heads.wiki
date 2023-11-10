@@ -41,3 +41,12 @@ Each Tuesday lab, we hold an in-person sprint meeting to discuss what we've acco
 * Walked through the application as it currently exists, looking for bugs and features that need improvement. Found a few and recorded them as issues.
 * Presented our current progress to the "customer" (represented by the TA) for feedback and reflection. Discussed and planned how we'd integrate this feedback in the final few days. This included a couple last-minute requirements, which we delegated out to appropriate parties.
 * Assigned the task of finishing up external documentation, especially the UML diagram.
+
+# Thursday November 9
+
+* Meeting moved forward from Friday to Thursday to give us a day until the deadline.
+* Addressed and discussed all outstanding issues with the group.
+* Everyone talked about what they had worked on over the past few days and the few remaining barriers left to implementation. We discussed different issues and compromises, and coordinated a final push towards completion.
+* Testing and bug-catching galore. Lots of little issues were found and patched up. Made the app more uniform.
+* Brought together different peoples' work, particularly on the photos and filters functionality.
+* Discussed outstanding issues with test cases. These probably won't be done for the Friday deadline, so instead an issue was created on GitHub that can be addressed soon after.
