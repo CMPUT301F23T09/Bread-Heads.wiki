@@ -17,6 +17,7 @@ When you begin working on an issue, move it to "In Progress" in the backlog. Whe
 * [UI Diagrams](https://github.com/CMPUT301F23T09/Bread-Heads/wiki/UI-Diagrams)
 * [Storyboard](https://github.com/CMPUT301F23T09/Bread-Heads/wiki/Storyboard)
 * [CRC Cards](https://github.com/CMPUT301F23T09/Bread-Heads/wiki/CRC-Cards)
+* [UML Diagram](https://github.com/CMPUT301F23T09/Bread-Heads/wiki/UML-Diagram)
 
 # Other Info
 
