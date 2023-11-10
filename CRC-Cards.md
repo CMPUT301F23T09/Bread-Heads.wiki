@@ -80,3 +80,12 @@
 | Allows user to change their displayed username | User |
 || UserList |
 || MainActivity |
+
+# FirestoreInteract
+| Responsibilities | Collaborators |
+|-|-|
+| Connects objects implementing FirestorePuttable interface with Firestore | Item |
+| Adds objects to Firestore | ItemList |
+| Retrieves objects from Firestore | Tag |
+| Manages user profiles | User |
+| Stores and downloads photos | MainActivity |
