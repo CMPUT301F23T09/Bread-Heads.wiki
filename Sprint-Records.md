@@ -50,3 +50,9 @@ Each Tuesday lab, we hold an in-person sprint meeting to discuss what we've acco
 * Testing and bug-catching galore. Lots of little issues were found and patched up. Made the app more uniform.
 * Brought together different peoples' work, particularly on the photos and filters functionality.
 * Discussed outstanding issues with test cases. These probably won't be done for the Friday deadline, so instead an issue was created on GitHub that can be addressed soon after.
+
+# Tuesday November 14
+
+* Discussed and reflected on our collective progress in part 3 (first half).
+* Discussed and assigned second-half issues, including some rough planning for the UI revamp. Issue assignment was based on natural follow-ups from first half work.
+* Planned out future sprints.
