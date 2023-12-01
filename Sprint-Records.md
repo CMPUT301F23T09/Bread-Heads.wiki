@@ -56,3 +56,27 @@ Each Tuesday lab, we hold an in-person sprint meeting to discuss what we've acco
 * Discussed and reflected on our collective progress in part 3 (first half).
 * Discussed and assigned second-half issues, including some rough planning for the UI revamp. Issue assignment was based on natural follow-ups from first half work.
 * Planned out future sprints.
+
+# Tuesday November 21
+
+* Demoed our project to our TA. Received and reflected on feedback.
+* Further discussion of our sprints/issues. Clarifying issues.
+* Discussed UI changes.
+
+# Friday November 24
+
+* Assigned all outstanding issues. Plan is for code to be essentially complete within a week, giving us time to test deliverables.
+* Group members discussed their progress and roadblocks.
+
+# Tuesday November 28
+
+* Last in-person group meeting.
+* Discussed our in-progress issues.
+* Began discussing deliverables and our plan for the presentation.
+* Arranged a meeting for Monday December 4 to rehearse the presentation.
+
+# Friday December 1
+
+* Reflection on code and addressing the handful of outstanding issues.
+* Assigned people to finishing touches on deliverables over the weekend. 
+* Further planning for our presentation.
