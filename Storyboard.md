@@ -1,9 +1,9 @@
 Click these links to open the storyboard in a dedicated page (easy zooming):
 
-- [3602 x 4585](https://github.com/CMPUT301F23T09/Bread-Heads/blob/Storyboard-finishing-touches/doc/Storyboard/App%20Main%20Menu@05x.png?raw=true)
-- [7204 x 9170](https://github.com/CMPUT301F23T09/Bread-Heads/blob/Storyboard-finishing-touches/doc/Storyboard/App%20Main%20Menu.png?raw=true)
+- [3602 x 4585](https://raw.githubusercontent.com/CMPUT301F23T09/Bread-Heads/main/doc/Storyboard/App%20Main%20Menu%4005x.png)
+- [7204 x 9170](https://raw.githubusercontent.com/CMPUT301F23T09/Bread-Heads/main/doc/Storyboard/App%20Main%20Menu.png)
 
-![App Main Menu](https://github.com/CMPUT301F23T09/Bread-Heads/blob/Storyboard-finishing-touches/doc/Storyboard/App%20Main%20Menu@05x.png?raw=true)
+![App Main Menu](https://raw.githubusercontent.com/CMPUT301F23T09/Bread-Heads/main/doc/Storyboard/App%20Main%20Menu%4005x.png)
 
 Many icons in our UI mockups are courtesy of the open-source [Iconsax Icon Set](https://iconduck.com/sets/iconsax-icon-set).
 
