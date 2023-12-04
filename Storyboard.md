@@ -8,3 +8,5 @@ Detailed descriptions of each screen and UI element are available [on this page]
 ![App Main Menu](https://github.com/CMPUT301F23T09/Bread-Heads/blob/Storyboard-finishing-touches/doc/Storyboard/App%20Main%20Menu@05x.png?raw=true)
 
 Many icons in our UI mockups are courtesy of the open-source [Iconsax Icon Set](https://iconduck.com/sets/iconsax-icon-set).
+
+Some of the icons used in our app are courtesy of the open-source [icons8.com](https://icons8.com/)
