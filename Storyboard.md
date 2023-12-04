@@ -1,7 +1,7 @@
 Click these links to open the storyboard in a dedicated page (easy zooming):
 
-- [2858 x 4043](https://github.com/CMPUT301F23T09/Bread-Heads/blob/Storyboard-finishing-touches/doc/Storyboard/App%20Main%20Menu@05x.png?raw=true)
-- [5716 x 8086](https://github.com/CMPUT301F23T09/Bread-Heads/blob/Storyboard-finishing-touches/doc/Storyboard/App%20Main%20Menu.png?raw=true)
+- [3602 x 4585](https://github.com/CMPUT301F23T09/Bread-Heads/blob/Storyboard-finishing-touches/doc/Storyboard/App%20Main%20Menu@05x.png?raw=true)
+- [7204 x 9170](https://github.com/CMPUT301F23T09/Bread-Heads/blob/Storyboard-finishing-touches/doc/Storyboard/App%20Main%20Menu.png?raw=true)
 
 Detailed descriptions of each screen and UI element are available [on this page](https://github.com/CMPUT301F23T09/Bread-Heads/wiki/UI-Diagrams).
 
